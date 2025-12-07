@@ -21,7 +21,7 @@ export default function Page() {
         </div>
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-full bg-blue-200" />
-          <span className="text-sm text-slate-700">Sam</span>
+          <span className="text-sm text-slate-700">User Profile</span>
         </div>
       </nav>
 
