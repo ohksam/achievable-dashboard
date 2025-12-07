@@ -38,7 +38,7 @@ export default function SkillSidebar({
   setSelectedSkill,
 }: SkillSidebarProps) {
   return (
-    <aside className="bg-white border border-slate-200 rounded-lg p-4">
+    <aside className="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-shadow p-4">
       <h2 className="text-sm font-semibold text-slate-700 mb-2">
         Reading & Writing
       </h2>

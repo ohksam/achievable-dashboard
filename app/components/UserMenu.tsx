@@ -24,6 +24,7 @@ export default function UserMenu() {
 
   return (
     <div ref={menuRef} className="relative">
+    {/* button */}
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
@@ -33,6 +34,7 @@ export default function UserMenu() {
         <span className="text-sm text-slate-700">User Profile</span>
       </button>
 
+    {/* menu */}
       <div
         className={[
           "absolute right-0 mt-2 w-44 rounded-md border border-slate-200 bg-white shadow-lg text-sm text-slate-700 py-1",

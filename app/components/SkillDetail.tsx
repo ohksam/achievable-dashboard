@@ -39,7 +39,7 @@ interface SkillDetailProps {
 export default function SkillDetail({ selectedSkill }: SkillDetailProps) {
   if (!selectedSkill) {
     return (
-      <div className="bg-white border border-slate-200 rounded-lg p-6 min-h-[300px] flex items-center justify-center">
+      <div className="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md p-6 min-h-[300px] flex items-center justify-center">
         <p className="text-slate-500 italic text-sm">
           Hover or click a topic on the left to see where you stand and what to
           do next.
@@ -51,7 +51,7 @@ export default function SkillDetail({ selectedSkill }: SkillDetailProps) {
   const { mastery, questions } = masteryBySkill[selectedSkill];
 
   return (
-    <div className="bg-white border border-slate-200 rounded-lg p-6 min-h-[300px] flex flex-col gap-4">
+    <div className="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md p-6 min-h-[300px] flex flex-col gap-4">
       <div>
         <h2 className="text-xl font-semibold text-blue-900 mb-1">
           {selectedSkill}

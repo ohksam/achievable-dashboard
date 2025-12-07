@@ -2,7 +2,7 @@
 
 export default function RecentActivity() {
   return (
-    <section className="bg-white border border-slate-200 rounded-lg p-4">
+    <section className="bg-white border border-slate-200 rounded-xl shadow-sm p-4">
       <h3 className="text-md font-semibold text-slate-700 mb-3">
         Recent Activity
       </h3>
