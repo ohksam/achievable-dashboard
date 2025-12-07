@@ -7,6 +7,7 @@ import SkillSidebar from "./components/SkillSidebar";
 import SkillDetail from "./components/SkillDetail";
 import RecentActivity from "./components/RecentActivity";
 import ComingSoon from "./components/ComingSoon";
+import UserMenu from "./components/UserMenu";
 
 export default function Page() {
   const [selectedSkill, setSelectedSkill] = useState<Skill | null>(null);
@@ -19,10 +20,7 @@ export default function Page() {
         <div className="font-semibold text-blue-900 text-lg">
           Achievable SAT Dashboard
         </div>
-        <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-full bg-blue-200" />
-          <span className="text-sm text-slate-700">User Profile</span>
-        </div>
+        <UserMenu />
       </nav>
 
       {/* Header Section */}
@@ -33,7 +31,7 @@ export default function Page() {
         {/* Left Sidebar */}
         <div className="w-64">
           <SkillSidebar
-            selectedSkill = {selectedSkill}
+            selectedSkill={selectedSkill}
             setSelectedSkill={setSelectedSkill}
           />
         </div>
