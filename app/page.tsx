@@ -32,7 +32,10 @@ export default function Page() {
       <div className="flex flex-1 px-6 py-6 gap-6">
         {/* Left Sidebar */}
         <div className="w-64">
-          <SkillSidebar setSelectedSkill={setSelectedSkill} />
+          <SkillSidebar
+            selectedSkill = {selectedSkill}
+            setSelectedSkill={setSelectedSkill}
+          />
         </div>
 
         {/* Right Detail Panel */}
