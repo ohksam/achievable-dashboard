@@ -33,19 +33,25 @@ export default function UserMenu() {
         <span className="text-sm text-slate-700">User Profile</span>
       </button>
 
-      {open && (
-        <div className="absolute right-0 mt-2 w-44 rounded-md border border-slate-200 bg-white shadow-lg text-sm text-slate-700 py-1">
-          <button className="w-full text-left px-3 py-2 hover:bg-slate-50">
-            View profile
-          </button>
-          <button className="w-full text-left px-3 py-2 hover:bg-slate-50">
-            Settings
-          </button>
-          <button className="w-full text-left px-3 py-2 text-red-600 hover:bg-red-50">
-            Sign out
-          </button>
-        </div>
-      )}
+      <div
+        className={[
+          "absolute right-0 mt-2 w-44 rounded-md border border-slate-200 bg-white shadow-lg text-sm text-slate-700 py-1",
+          "transform origin-top-right transition-all duration-150",
+          open
+            ? "opacity-100 scale-100 pointer-events-auto"
+            : "opacity-0 scale-95 pointer-events-none",
+        ].join(" ")}
+      >
+        <button className="w-full text-left px-3 py-2 hover:bg-slate-50">
+          View profile
+        </button>
+        <button className="w-full text-left px-3 py-2 hover:bg-slate-50">
+          Settings
+        </button>
+        <button className="w-full text-left px-3 py-2 text-red-600 hover:bg-red-50">
+          Sign out
+        </button>
+      </div>
     </div>
   );
 }
