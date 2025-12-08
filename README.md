@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Achievable SAT Dashboard
 
-## Getting Started
+This project is a single-page dashboard that represents what a high-school learner might see when logging into Achievable midway through their SAT preparation. It is intentionally a UX facade rather than a full product, per the prompt. The goal was to demonstrate product thinking, clean UI structure, and modern Next.js + TypeScript practices.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 Product Goals
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Give the learner an immediate sense of progress and confidence  
+- Highlight strengths and weaknesses across SAT skill domains  
+- Provide a clear, actionable next step for studying  
+- Keep the interface calm, approachable, and low-stress  
+- Mirror the design patterns used by modern edtech platforms (Achievable, Khan Academy, Coursera)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧠 Key Features
 
-## Learn More
+### **Smart Default: Auto-select weakest skill**
+On load, the dashboard automatically selects the learner’s *weakest skill* based on mastery percentages.  
+This immediately focuses attention on the area where study effort is most impactful.
 
-To learn more about Next.js, take a look at the following resources:
+### **Structured SAT skill navigation**
+The left sidebar breaks skills into the SAT’s two domains:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Reading & Writing**  
+- **Math**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Hovering or clicking updates the content panel instantly.
 
-## Deploy on Vercel
+### **Dynamic skill detail panel**
+The main card includes:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Skill overview  
+- Mastery percentage  
+- Questions answered  
+- Progress bar  
+- A recommended “next focused session”  
+- Quick actions (e.g., 20-minute practice, review past mistakes)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### **Recent activity feed**
+A simple, readable activity section to reinforce momentum and consistency.
+
+### **Clean, modern UI**
+- Rounded-xl card components  
+- Subtle shadows for hierarchy  
+- Soft color palette for cognitive ease  
+- Smooth animated profile dropdown  
+- Responsive layout for mid-size screens
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+
+These choices support rapid iteration, clear component boundaries, and a modern feel similar to Achievable’s production stack.
+
+---
+
+## 📁 Component Structure
+
+app/
+├── components/
+│ ├── Header.tsx
+│ ├── SkillSidebar.tsx
+│ ├── SkillDetail.tsx
+│ ├── RecentActivity.tsx
+│ ├── UserMenu.tsx
+│ └── ComingSoon.tsx
+├── data/
+│ └── mastery.ts
+├── types/
+│ └── Skill.ts
+└── page.tsx
+
+
+Each component is intentionally small and focused.  
+Shared data (such as mastery percentages) is extracted into a dedicated module.
+
+---
+
+## 🎨 Design Choices
+
+- **Blue-first palette** for trust, clarity, and reduced decision fatigue  
+- **Rounded-xl containers** to create a friendlier, student-oriented feel  
+- **Shadow-sm** for card hierarchy without visual noise  
+- **Minimal accents** to keep attention on content rather than decoration  
+- **Clear text hierarchy** (section titles, micro-copy, buttons)
+
+The overall goal was to make a stressed test-prep student feel oriented and encouraged within seconds.
+
+---
+
+## 🚀 If I Had More Time
+
+- Dark mode toggle  
+- Mobile-first layout  
+- Animated transitions for skill panels  
+- Actual study streaks or goal tracking  
+- Embedded lesson previews or video support  
+- API-driven mastery + activity instead of static data  
+- Teacher/coach view for monitoring student progress

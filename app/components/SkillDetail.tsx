@@ -1,16 +1,6 @@
 "use client";
 import { Skill } from "../types/Skill";
-
-const masteryBySkill: Record<Skill, { mastery: number; questions: number }> = {
-  "Information & Ideas": { mastery: 54, questions: 96 },
-  "Craft & Structure": { mastery: 47, questions: 72 },
-  "Expression of Ideas": { mastery: 61, questions: 88 },
-  "Standard English Conventions": { mastery: 73, questions: 110 },
-  "Heart of Algebra": { mastery: 58, questions: 103 },
-  "Problem Solving & Data Analysis": { mastery: 42, questions: 91 },
-  "Passport to Advanced Math": { mastery: 65, questions: 80 },
-  "Geometry & Trigonometry": { mastery: 39, questions: 54 },
-};
+import { masteryBySkill } from "../data/mastery";
 
 
 const descriptions = {

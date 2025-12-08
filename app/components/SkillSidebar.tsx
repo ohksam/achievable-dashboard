@@ -1,6 +1,7 @@
 "use client";
 
 import { Skill } from "../types/Skill";
+import { masteryBySkill } from "../data/mastery";
 
 const readingWriting: Skill[] = [
   "Information & Ideas",
@@ -15,18 +16,6 @@ const math: Skill[] = [
   "Passport to Advanced Math",
   "Geometry & Trigonometry",
 ];
-
-// lightweight mastery data just for the sidebar display
-const masteryBySkill: Record<Skill, { mastery: number }> = {
-  "Information & Ideas": { mastery: 54 },
-  "Craft & Structure": { mastery: 47 },
-  "Expression of Ideas": { mastery: 61 },
-  "Standard English Conventions": { mastery: 73 },
-  "Heart of Algebra": { mastery: 58 },
-  "Problem Solving & Data Analysis": { mastery: 42 },
-  "Passport to Advanced Math": { mastery: 65 },
-  "Geometry & Trigonometry": { mastery: 39 },
-};
 
 interface SkillSidebarProps {
   selectedSkill: Skill | null;

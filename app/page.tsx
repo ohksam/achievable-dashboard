@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Skill } from "./types/Skill";
+import { weakestSkill } from "./data/mastery";
 import Header from "./components/Header";
 import SkillSidebar from "./components/SkillSidebar";
 import SkillDetail from "./components/SkillDetail";
@@ -10,7 +11,7 @@ import ComingSoon from "./components/ComingSoon";
 import UserMenu from "./components/UserMenu";
 
 export default function Page() {
-  const [selectedSkill, setSelectedSkill] = useState<Skill | null>(null);
+  const [selectedSkill, setSelectedSkill] = useState<Skill | null>(weakestSkill);
 
 
   return (
