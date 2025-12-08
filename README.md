@@ -63,23 +63,25 @@ These choices support rapid iteration, clear component boundaries, and a modern 
 
 ## 📁 Component Structure
 
+```
 app/
-├── components/
-│ ├── Header.tsx
-│ ├── SkillSidebar.tsx
-│ ├── SkillDetail.tsx
-│ ├── RecentActivity.tsx
-│ ├── UserMenu.tsx
-│ └── ComingSoon.tsx
-├── data/
-│ └── mastery.ts
-├── types/
-│ └── Skill.ts
-└── page.tsx
-
+  ├── components/
+  │     ├── Header.tsx
+  │     ├── SkillSidebar.tsx
+  │     ├── SkillDetail.tsx
+  │     ├── RecentActivity.tsx
+  │     ├── UserMenu.tsx
+  │     └── ComingSoon.tsx
+  ├── data/
+  │     └── mastery.ts
+  ├── types/
+  │     └── Skill.ts
+  └── page.tsx
+```
 
 Each component is intentionally small and focused.  
 Shared data (such as mastery percentages) is extracted into a dedicated module.
+
 
 ---
 
