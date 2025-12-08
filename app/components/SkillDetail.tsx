@@ -74,7 +74,7 @@ export default function SkillDetail({ selectedSkill }: SkillDetailProps) {
         <p className="font-semibold mb-1">Next focused session</p>
         <p className="text-xs text-blue-900/80">
           Spend ~20 minutes on a short, targeted practice set for this skill.
-          We’ll mix missed questions with a few new ones to reinforce learning.
+          We'll mix missed questions with a few new ones to reinforce learning.
         </p>
       </div>
 
