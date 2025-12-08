@@ -38,14 +38,14 @@ export default function Header() {
       <div className="mt-4 flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
         <div className="text-sm text-slate-700 flex items-center gap-2">
           <span className="inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-800 border border-blue-100">
-            Target Test Date: May 3, 2026
+            Target Test Date: Feb 3, 2026
           </span>
           <span className="hidden md:inline text-xs text-slate-500">
             ~8 weeks to go
           </span>
         </div>
         <div className="text-sm italic text-slate-500 text-right">
-          “Small steps add up — you’re getting closer every day.”
+          “Small steps add up - you're getting closer every day.”
         </div>
       </div>
     </section>
